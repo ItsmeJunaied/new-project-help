@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "eslint",
     "check:brand": "node scripts/check-brand-colour.mjs",
-    "build:icons": "node scripts/build-favicon.mjs",
-    "build:tech-marks": "node scripts/build-tech-marks.mjs",
-    "build:service-images": "node scripts/service-images/build.mjs --write"
+    "build:icons": "node init && node scripts/build-favicon.mjs",
+    "build:tech-marks": "node init && node scripts/build-tech-marks.mjs",
+    "build:service-images": "node init && node scripts/service-images/build.mjs --write"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
